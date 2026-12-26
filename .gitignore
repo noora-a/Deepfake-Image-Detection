@@ -20,12 +20,7 @@ data/raw/
 data/processed/
 *.zip
 
-# Trained model files (publish separately, e.g. as GitHub Release assets)
-models/*.h5
-models/*.hdf5
-models/*.keras
-models/*.weights
-models/*.weights.h5
+# Trained model files
 
 # Training outputs and logs
 logs/
